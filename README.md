@@ -234,26 +234,7 @@ The repository includes a GitHub Actions CI workflow located at:
 
 The workflow provides automated build verification for the application.
 
-## Verification Checklist
 
-- [x] Docker Compose build completed successfully.
-- [x] Spring Boot backend running successfully.
-- [x] Angular frontend built successfully.
-- [x] MySQL database connectivity verified.
-- [x] Administrator login verified.
-- [x] Dashboard functionality verified.
-- [x] Department creation verified.
-- [x] Employee creation verified.
-- [x] Employee editing verified.
-- [x] Employee deletion verified.
-- [x] Employee search and filtering verified.
-- [x] Swagger UI accessible.
-- [x] Logout functionality verified.
-- [x] Source code published on GitHub.
-- [ ] Backend Maven test suite independently verified.
-- [ ] GitHub Actions CI results verified.
-- [ ] Viewer authorization and API error responses verified.
-- [ ] Database persistence after restart verified.
 
 ## Security
 
